@@ -1,0 +1,16 @@
+# local configuration and generated index
+.env
+chroma_db/
+__pycache__/
+*.pyc
+
+# third-party PDFs are not redistributed (see data/metadata.csv for the links);
+# only the author's own papers are tracked
+papers/*
+!papers/QdS.pdf
+!papers/PD.pdf
+!papers/qpo1_Bianchini.pdf
+
+# v1: cached text of third-party PDFs
+v1_astrobot/chunks_cache.json
+v1_astrobot/papers/*
