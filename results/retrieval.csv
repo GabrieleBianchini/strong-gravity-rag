@@ -1,0 +1,61 @@
+id,set,blocco,best_sim,hit@1,hit@5,rr,retrieved
+QNM-01,tuning,QNM,0.8411402702331543,False,True,0.5,KZ_review p7; KZ_review p7; KZ_review p7; qnm4_BCS p50; KZ_review p7
+QNM-02,tuning,QNM,0.8207520246505737,False,True,0.2,qnm4_BCS p8; gr2_mimickers p47; qnm4_BCS p26; gr2_mimickers p30; KZ_review p8
+QNM-03,test,QNM,0.7810298204421997,False,False,0.0,qnm4_BCS p77; co1_CardosoPani p72; qnm4_BCS p77; qnm4_BCS p61; qnm4_BCS p79
+QNM-04,tuning,QNM,0.751014232635498,False,False,0.0,gr2_mimickers p3; qnm4_BCS p62; qnm6_Iida p1; GW5_Dong p2; GW5_Dong p1
+QNM-05,test,QNM,0.8906401991844177,False,False,0.0,QdS p10; QdS p1; QdS p10; QdS p3; QdS p3
+QNM-06,test,QNM,0.7487777471542358,False,False,0.0,QdS p1; QdS p2; QdS p10; QdS p1; QdS p10
+QNM-07,test,QNM,0.801895022392273,False,False,0.0,PD p1; PD p1; PD p1; PD p2; qnm4_BCS p3
+QNM-08,test,QNM,0.7277371287345886,False,False,0.0,PD p1; PD p1; PD p1; PD p2; PD p2
+QNM-09,tuning,QNM,0.8530278205871582,False,True,0.25,qnm5_Tanay p1; qnm5_Tanay p1; qnm5_Tanay p5; qnm5_Tanay p5; qnm5_Tanay p2
+QNM-10,test,QNM,0.869186282157898,False,False,0.0,qnm6_Iida p2; qnm6_Iida p1; qnm6_Iida p2; qnm6_Iida p4; qnm6_Iida p10
+CO-01,test,Oggetti compatti,0.7367513179779053,False,True,0.3333333333333333,co1_CardosoPani p24; co1_CardosoPani p22; co1_CardosoPani p7; co1_CardosoPani p22; co1_CardosoPani p23
+CO-02,tuning,Oggetti compatti,0.7315829992294312,True,True,1.0,co1_CardosoPani p21; co1_CardosoPani p21; co1_CardosoPani p13; co1_CardosoPani p51; co1_CardosoPani p52
+CO-03,tuning,Oggetti compatti,0.7882934212684631,False,False,0.0,co1_CardosoPani p36; co1_CardosoPani p71; co1_CardosoPani p45; co1_CardosoPani p44; co1_CardosoPani p35
+CO-04,tuning,Oggetti compatti,0.7135096788406372,False,True,0.25,co2_Hawking p20; co2_Hawking p20; co2_Hawking p4; co2_Hawking p4; co2_Hawking p13
+CO-05,test,Oggetti compatti,0.6987665295600891,False,True,0.5,co2_Hawking p19; co2_Hawking p18; co2_Hawking p20; co2_Hawking p17; co2_Hawking p10
+CO-06,tuning,Oggetti compatti,0.7779374122619629,False,False,0.0,co3_KerrGeod p1; co3_KerrGeod p2; co3_KerrGeod p1; co3_KerrGeod p1; co3_KerrGeod p2
+CO-07,test,Oggetti compatti,0.7172873020172119,False,True,0.5,co3_KerrGeod p5; co3_KerrGeod p5; co3_KerrGeod p16; co3_KerrGeod p16; co3_KerrGeod p16
+CO-08,test,Oggetti compatti,0.744388222694397,True,True,1.0,co4_NS_EoS p2; co4_NS_EoS p2; co4_NS_EoS p2; co4_NS_EoS p6; co4_NS_EoS p6
+CO-09,test,Oggetti compatti,0.6375517845153809,True,True,1.0,co4_NS_EoS p14; co4_NS_EoS p14; co4_NS_EoS p14; co4_NS_EoS p2; co4_NS_EoS p14
+CO-10,test,Oggetti compatti,0.7313862442970276,True,True,1.0,co4_NS_EoS p15; co4_NS_EoS p6; co4_NS_EoS p15; co4_NS_EoS p6; co4_NS_EoS p24
+QPO-01,tuning,QPO,0.7576479911804199,False,False,0.0,qpo1_Bianchini p1; qpo1_Bianchini p4; qpo1_Bianchini p2; qpo1_Bianchini p10; qpo1_Bianchini p10
+QPO-02,test,QPO,0.6353657245635986,False,True,0.5,qpo1_Bianchini p2; qpo1_Bianchini p6; qpo1_Bianchini p4; qpo1_Bianchini p3; qpo1_Bianchini p5
+QPO-03,test,QPO,0.8582415580749512,True,True,1.0,qpo2_Stella p2; qpo2_Stella p1; qpo2_Stella p10; qpo5_Giambo p2; qpo2_Stella p4
+QPO-04,tuning,QPO,0.7856438159942627,False,True,0.25,qpo2_Stella p8; qpo2_Stella p1; qpo2_Stella p2; qpo2_Stella p10; qpo2_Stella p10
+QPO-05,test,QPO,0.7839930057525635,True,True,1.0,qpo3_IngramMotta p3; qpo2_Stella p1; qpo3_IngramMotta p15; qpo3_IngramMotta p14; qpo3_IngramMotta p13
+QPO-06,tuning,QPO,0.7908936738967896,True,True,1.0,qpo3_IngramMotta p4; qpo3_IngramMotta p7; qpo3_IngramMotta p9; qpo3_IngramMotta p8; qpo3_IngramMotta p4
+QPO-07,test,QPO,0.8217623233795166,True,True,1.0,qpo3_IngramMotta p37; qpo3_IngramMotta p37; qpo3_IngramMotta p53; qpo3_IngramMotta p38; qpo2_Stella p11
+QPO-08,test,QPO,0.7302857637405396,True,True,1.0,qpo4_Donmez p8; qpo4_Donmez p8; qpo4_Donmez p10; qpo4_Donmez p8; GW4_EHT_M87 p6
+QPO-09,tuning,QPO,0.82779860496521,True,True,1.0,qpo5_Giambo p1; qpo5_Giambo p1; qpo5_Giambo p13; qpo5_Giambo p4; qpo5_Giambo p1
+QPO-10,test,QPO,0.7586026787757874,False,False,0.0,qpo5_Giambo p11; qpo5_Giambo p11; qpo5_Giambo p2; qpo5_Giambo p11; qpo5_Giambo p2
+GR-01,test,Relatività generale e oltre,0.7660056948661804,True,True,1.0,gr1_Boonserm p49; gr1_Boonserm p50; gr1_Boonserm p33; gr1_Boonserm p34; gr1_Boonserm p39
+GR-02,test,Relatività generale e oltre,0.7739458084106445,True,True,1.0,gr1_Boonserm p80; gr1_Boonserm p80; gr2_mimickers p15; gr3_modgrav p22; co1_CardosoPani p22
+GR-03,test,Relatività generale e oltre,0.8037731051445007,False,False,0.0,gr1_Boonserm p100; gr1_Boonserm p98; gr1_Boonserm p15; gr1_Boonserm p110; gr1_Boonserm p113
+GR-04,tuning,Relatività generale e oltre,0.6956838965415955,False,False,0.0,gr2_mimickers p1; gr2_mimickers p14; gr2_mimickers p64; gr2_mimickers p3; gr2_mimickers p37
+GR-05,test,Relatività generale e oltre,0.7259846925735474,True,True,1.0,gr2_mimickers p31; QdS p1; QdS p3; KZ_review p17; QdS p10
+GR-06,test,Relatività generale e oltre,0.8315118551254272,False,True,0.5,gr2_mimickers p35; gr2_mimickers p35; gr2_mimickers p60; gr2_mimickers p36; gr2_mimickers p56
+GR-07,tuning,Relatività generale e oltre,0.6688867211341858,False,True,0.3333333333333333,gr3_modgrav p9; gr3_modgrav p8; gr3_modgrav p9; gr3_modgrav p36; gr3_modgrav p1
+GR-08,tuning,Relatività generale e oltre,0.7824036478996277,False,True,0.3333333333333333,gr3_modgrav p15; gr3_modgrav p12; gr3_modgrav p14; gr3_modgrav p18; gr3_modgrav p14
+GR-09,tuning,Relatività generale e oltre,0.7329854369163513,False,False,0.0,qnm4_BCS p9; qnm4_BCS p63; qnm4_BCS p84; qnm4_BCS p3; qnm4_BCS p85
+GR-10,test,Relatività generale e oltre,0.7755378484725952,True,True,1.0,gr3_modgrav p31; gr3_modgrav p31; gr3_modgrav p20; gr3_modgrav p21; gr3_modgrav p21
+GW-01,tuning,Onde gravitazionali ed EHT,0.7698923349380493,False,True,0.5,GW1_Carullo p2; GW1_Carullo p2; GW2_IsiFarr p5; GW2_IsiFarr p3; GW2_IsiFarr p5
+GW-02,tuning,Onde gravitazionali ed EHT,0.7795581817626953,True,True,1.0,GW1_Carullo p7; GW2_IsiFarr p1; GW2_IsiFarr p1; GW1_Carullo p1; GW2_IsiFarr p5
+GW-03,test,Onde gravitazionali ed EHT,0.7568584680557251,True,True,1.0,GW2_IsiFarr p1; GW2_IsiFarr p5; GW5_Dong p6; GW1_Carullo p7; GW5_Dong p13
+GW-04,test,Onde gravitazionali ed EHT,0.7800002098083496,True,True,1.0,GW2_IsiFarr p2; GW2_IsiFarr p1; GW2_IsiFarr p3; GW2_IsiFarr p2; GW2_IsiFarr p5
+GW-05,test,Onde gravitazionali ed EHT,0.7776562571525574,False,True,0.2,GW3_Guzzardi p12; GW3_Guzzardi p17; GW3_Guzzardi p10; GW3_Guzzardi p10; GW3_Guzzardi p1
+GW-06,test,Onde gravitazionali ed EHT,0.7859882116317749,True,True,1.0,GW3_Guzzardi p9; GW3_Guzzardi p9; GW3_Guzzardi p7; GW3_Guzzardi p9; GW3_Guzzardi p13
+GW-07,tuning,Onde gravitazionali ed EHT,0.7959355115890503,True,True,1.0,GW4_EHT_M87 p3; GW4_EHT_M87 p3; GW4_EHT_M87 p3; GW4_EHT_M87 p2; GW4_EHT_M87 p3
+GW-08,test,Onde gravitazionali ed EHT,0.825329065322876,True,True,1.0,GW4_EHT_M87 p8; GW4_EHT_M87 p1; GW4_EHT_M87 p8; GW4_EHT_M87 p9; GW4_EHT_M87 p9
+GW-09,tuning,Onde gravitazionali ed EHT,0.8685977458953857,False,True,0.5,GW5_Dong p6; GW5_Dong p2; GW5_Dong p3; GW5_Dong p1; GW5_Dong p5
+GW-10,test,Onde gravitazionali ed EHT,0.7055313587188721,False,True,0.3333333333333333,GW5_Dong p5; GW5_Dong p2; GW5_Dong p2; GW5_Dong p14; GW5_Dong p4
+NEG-01,tuning,Negative,0.31535208225250244,False,False,0.0,co4_NS_EoS p4; co4_NS_EoS p4; co1_CardosoPani p27; co1_CardosoPani p62; PD p10
+NEG-02,tuning,Negative,0.33946889638900757,False,False,0.0,qnm4_BCS p8; GW4_EHT_M87 p9; co1_CardosoPani p77; co1_CardosoPani p1; co1_CardosoPani p17
+NEG-03,test,Negative,0.28342360258102417,False,False,0.0,GW2_IsiFarr p5; co1_CardosoPani p31; co1_CardosoPani p5; PD p15; PD p15
+NEG-04,test,Negative,0.4314640164375305,False,False,0.0,co1_CardosoPani p5; co1_CardosoPani p8; co1_CardosoPani p1; co1_CardosoPani p5; GW4_EHT_M87 p9
+NEG-05,tuning,Negative,0.5020254850387573,False,False,0.0,KZ_review p2; co2_Hawking p21; co2_Hawking p4; co2_Hawking p1; co2_Hawking p6
+NEG-06,test,Negative,0.39219236373901367,False,False,0.0,co1_CardosoPani p35; KZ_review p10; qnm4_BCS p82; co1_CardosoPani p70; qnm4_BCS p64
+NEG-07,test,Negative,0.2827329635620117,False,False,0.0,GW4_EHT_M87 p10; GW4_EHT_M87 p7; co1_CardosoPani p4; qpo5_Giambo p3; co1_CardosoPani p63
+NEG-08,test,Negative,0.3747628927230835,False,False,0.0,KZ_review p25; co2_Hawking p21; co2_Hawking p21; co2_Hawking p1; co1_CardosoPani p16
+NEG-09,test,Negative,0.5120146870613098,False,False,0.0,GW3_Guzzardi p4; GW3_Guzzardi p9; GW3_Guzzardi p6; qpo3_IngramMotta p13; qpo3_IngramMotta p13
+NEG-10,tuning,Negative,0.310596227645874,False,False,0.0,qpo5_Giambo p11; gr2_mimickers p9; qpo3_IngramMotta p53; co1_CardosoPani p10; gr2_mimickers p62

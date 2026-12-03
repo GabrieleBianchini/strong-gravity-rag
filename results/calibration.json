@@ -1,0 +1,40 @@
+{
+  "sim_threshold": 0.6689,
+  "threshold_balanced_accuracy": 0.975,
+  "temperature": 0.5,
+  "max_per_pdf": 5,
+  "tuning_scores": {
+    "0.0": {
+      "n_answerable": 20,
+      "n_negative": 4,
+      "hit@1": 0.25,
+      "hit@5": 0.7,
+      "MRR": 0.4058333333333334,
+      "answer_rate": 0.95,
+      "final_check_pass_rate": 0.95,
+      "BLEU": 0.2508364126216972,
+      "ROUGE-1": 0.5117165226124386,
+      "ROUGE-L": 0.40632021475958596,
+      "semantic_similarity": 0.7789169918133728,
+      "negatives_correctly_refused": 1.0,
+      "latency_p50_s": 37.28632354736328,
+      "latency_p95_s": 94.67967392206192
+    },
+    "0.5": {
+      "n_answerable": 20,
+      "n_negative": 4,
+      "hit@1": 0.25,
+      "hit@5": 0.7,
+      "MRR": 0.4058333333333334,
+      "answer_rate": 0.95,
+      "final_check_pass_rate": 0.95,
+      "BLEU": 0.24784634492563512,
+      "ROUGE-1": 0.5117939842617114,
+      "ROUGE-L": 0.4010001476834014,
+      "semantic_similarity": 0.7802440955488827,
+      "negatives_correctly_refused": 1.0,
+      "latency_p50_s": 14.543280720710754,
+      "latency_p95_s": 65.09795081615448
+    }
+  }
+}

@@ -1,0 +1,24 @@
+﻿id,blocco,titolo,autori,anno,riferimento,file
+KZ_review,QNM,Quasinormal modes of black holes: from astrophysics to string theory,"R. A. Konoplya, A. Zhidenko",2011,arXiv:1102.4014,KZ_review.pdf
+QdS,QNM,Quasinormal modes of massless scalar perturbations on a quasi-de Sitter spacetime,"G. Bianchini, O. Luongo",2026,in preparazione,QdS.pdf
+PD,QNM,Plebański-Demiański metric in vacuum: a study of gravitational quasinormal modes,"G. Bianchini, S. Gambino, O. Luongo",2026,in preparazione,PD.pdf
+qnm4_BCS,QNM,Quasinormal modes of black holes and black branes,"E. Berti, V. Cardoso, A. O. Starinets",2009,arXiv:0905.2975,qnm4_BCS.pdf
+qnm5_Tanay,QNM,Towards a more robust algorithm for computing the Kerr quasinormal mode frequencies,S. Tanay,2022,arXiv:2210.03657,qnm5_Tanay.pdf
+qnm6_Iida,QNM,Parameter estimation of ringdown quasinormal modes with autoencoder,"M. Iida, H. Motohashi, H. Takahashi",2026,arXiv:2609.14277,qnm6_Iida.pdf
+co1_CardosoPani,Oggetti compatti,Testing the nature of dark compact objects: a status report,"V. Cardoso, P. Pani",2019,arXiv:1904.05363,co1_CardosoPani.pdf
+co2_Hawking,Oggetti compatti,Particle creation by black holes,S. W. Hawking,1975,"Commun. Math. Phys. 43, 199",co2_Hawking.pdf
+co3_KerrGeod,Oggetti compatti,Kerr geodesics in terms of Weierstrass elliptic functions,"A. Cieślik, E. Hackmann, P. Mach",2023,arXiv:2305.07771,co3_KerrGeod.pdf
+co4_NS_EoS,Oggetti compatti,The equation of state for neutron stars,V. Dexheimer,2026,arXiv:2607.17006,co4_NS_EoS.pdf
+qpo1_Bianchini,QPO,The macroscopic precession model: describing quasi-periodic oscillations including internal structures of test bodies,"G. Bianchini, O. Luongo, M. Muccino",2025,arXiv:2512.12242,qpo1_Bianchini.pdf
+qpo2_Stella,QPO,The relativistic precession model for QPOs in low mass X-ray binaries,L. Stella,2000,arXiv:astro-ph/0011395,qpo2_Stella.pdf
+qpo3_IngramMotta,QPO,A review of quasi-periodic oscillations from black hole X-ray binaries: observation and theory,"A. R. Ingram, S. E. Motta",2020,arXiv:2001.08758,qpo3_IngramMotta.pdf
+qpo4_Donmez,QPO,Quasi periodic oscillations (QPOs) and frequencies in an accretion disk and comparison with the numerical results from non-rotating black hole computed by the GRH code,O. Donmez,2006,arXiv:astro-ph/0608145,qpo4_Donmez.pdf
+qpo5_Giambo,QPO,Generalizing the relativistic precession model of quasi-periodic oscillations through anharmonic corrections,"R. Giambò, O. Luongo, M. Muccino, A. Rossi",2025,arXiv:2504.18403,qpo5_Giambo.pdf
+gr1_Boonserm,Relatività generale e oltre,Some exact solutions in general relativity (Master's thesis),P. Boonserm,2005,arXiv:gr-qc/0610149,gr1_Boonserm.pdf
+gr2_mimickers,Relatività generale e oltre,Exploring the landscape of black hole mimickers,"S. N. Solodukhin, V. Tagiev",2025,arXiv:2511.03879,gr2_mimickers.pdf
+gr3_modgrav,Relatività generale e oltre,"Modified theories of gravity: why, how and what?","S. Shankaranarayanan, J. P. Johnson",2022,arXiv:2204.06533,gr3_modgrav.pdf
+GW1_Carullo,Onde gravitazionali ed EHT,Observational black hole spectroscopy: a time-domain multimode analysis of GW150914,"G. Carullo, W. Del Pozzo, J. Veitch",2019,arXiv:1902.07527,GW1_Carullo.pdf
+GW2_IsiFarr,Onde gravitazionali ed EHT,Revisiting the ringdown of GW150914,"M. Isi, W. M. Farr",2022,arXiv:2202.02941,GW2_IsiFarr.pdf
+GW3_Guzzardi,Onde gravitazionali ed EHT,Imaging a black hole shadow through the Event Horizon Telescope: a study in scientific collaboration and its epistemic constraints,L. Guzzardi,?,doi:10.1017/S026988972510094X,GW3_Guzzardi.pdf
+GW4_EHT_M87,Onde gravitazionali ed EHT,First M87 Event Horizon Telescope results. I. The shadow of the supermassive black hole,The Event Horizon Telescope Collaboration,2019,doi:10.3847/2041-8213/ab0ec7,GW4_EHT_M87.pdf
+GW5_Dong,Onde gravitazionali ed EHT,A practical Bayesian method for gravitational-wave ringdown analysis with multiple modes,"Y. Dong, Z. Wang, H.-T. Wang, J. Zhao, L. Shao",2025,arXiv:2502.01093,GW5_Dong.pdf

@@ -1,0 +1,16 @@
+{
+  "n_answerable": 30,
+  "n_negative": 6,
+  "hit@1": 0.5,
+  "hit@5": 0.7333333333333333,
+  "MRR": 0.5955555555555555,
+  "answer_rate": 0.8666666666666667,
+  "final_check_pass_rate": 0.8666666666666667,
+  "BLEU": 0.20729442046543448,
+  "ROUGE-1": 0.439407034323897,
+  "ROUGE-L": 0.34583050476517824,
+  "semantic_similarity": 0.7153203611071349,
+  "negatives_correctly_refused": 1.0,
+  "latency_p50_s": 39.77214956283569,
+  "latency_p95_s": 89.11148500442505
+}
