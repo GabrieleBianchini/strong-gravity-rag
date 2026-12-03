@@ -113,3 +113,7 @@ More details and the reasons behind every choice are in [`MOTIVAZIONI.md`](MOTIV
 Rispetto all'architettura del corso aggiunge più fonti con metadati, una pulizia dei testi controllata sul golden set, chunking con sovrapposizione, Chroma, un controllo iniziale e un controllo finale delle risposte, la modalità verbose e una valutazione completa. Le scelte (soglia, temperatura, limite di pezzi per PDF) non le ho fissate a mano: le decide la valutazione sulle domande di tuning, e i risultati li misuro solo sulle domande di test.
 
 In breve, il bot trova la fonte giusta in circa tre casi su quattro, rifiuta tutte le domande trappola e risponde con frasi che dicono le stesse cose dei riferimenti. I punti deboli sono il blocco sui modi quasi-normali, dove i paper si somigliano troppo, e il controllo finale, che sul golden set non migliora i risultati e rallenta le risposte. Le motivazioni di ogni scelta sono in [`MOTIVAZIONI.md`](MOTIVAZIONI.md).
+
+## License
+
+The code is released under the MIT License. The papers in `papers/` and the quoted passages in `data/` remain the property of their authors and are not covered by this license.
